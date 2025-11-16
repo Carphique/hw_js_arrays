@@ -1,0 +1,133 @@
+<html>
+<body>
+<script>
+    // --- Task 1 --- 
+    /*let shoppingList = [
+        { name : "Піца", quantity: 2, bought: true },
+        { name : "Яблучкі", quantity: 10, bought: false },
+        { name : "Картошечка", quantity: 4, bought: true }
+    ];
+    
+    function checkBoughtOrNo(list) {
+        let notBought = list.filter(item => !item.bought);
+        let bought = list.filter(item => item.bought);
+        
+        console.log("Не куплені:");
+        notBought.forEach(item => console.log(item.name, item.quantity));
+        console.log("Куплені:");
+        bought.forEach(item => console.log(item.name, item.quantity));
+    }
+    
+    function addItem(list, name, quantity) {
+        const item = list.find(product => product.name === name);
+        
+        if (item) {
+            item.quantity += quantity;
+            console.log(`Додана кількість ${name}`);
+        }
+        else {
+            list.push({name, quantity, bought: false});
+            console.log(`Додано у список продуктів ${name}`);
+        }
+    }
+    
+    function buyItem(list,name) {
+        const item = list.find(product => product.name === name);
+        
+        if (item) {
+            item.bought = true;
+        }
+        else {
+            console.log("Такого товару нема");
+        }
+    }
+    
+    checkBoughtOrNo(shoppingList);
+    
+    addItem(shoppingList, "Картошечка", 5);
+    addItem(shoppingList, "Кола - діабет", 2);
+    addItem(shoppingList, "Кола - рак", 4);
+    
+    buyItem(shoppingList, "Яблучкі");
+    
+    checkBoughtOrNo(shoppingList); */
+    
+    // --- Task 2 ---
+    /*let bill = [
+        { name : "Чокопай", quantity : 2, cost : 19.99 },
+        { name : "Піво", quantity : 25, cost : 59.99 },
+        { name : "Сухарікі", quantity : 4, cost : 35.50 },
+        { name : "Жуйка", quantity : 1, cost : 20 }
+    ]
+    
+    function PrintOurBill(bill) 
+    {
+        console.log("=== ЧЕК ===");
+        bill.forEach(item => 
+            console.log(`${item.name}: ${item.quantity} шт | ${item.cost} грн`)
+        );
+    }
+    
+    function CountAllCost(bill) 
+    {
+       let billCost = 0;
+       
+       bill.forEach(item => {
+            billCost += item.quantity * item.cost;
+        });
+        
+       console.log(`Ціна чеку: ${billCost} грн`);
+    }
+    
+    function theMostExpensive(bill) 
+    {
+        
+       let max = bill[0]; 
+       for (item of bill) {
+           if (item.cost > max.cost) {
+               max = item;
+           }
+       }
+        console.log(`Найдорожча покупочка: ${max.name} — ${max.cost} грн`);
+    }
+    
+    function averageCost(bill) 
+    {
+        let totalSum = 0;
+        let totalQuantity = 0;
+
+        bill.forEach(item => {
+            totalSum += item.cost * item.quantity;
+            totalQuantity += item.quantity;
+        });
+
+        let result = totalSum / totalQuantity;
+
+        console.log(`Середня ціна одного товару: ${result} грн`);   
+    }
+    
+    PrintOurBill(bill);
+    CountAllCost(bill);
+    theMostExpensive(bill);
+    averageCost(bill);*/
+    
+    // --- Task 3 ---
+    /*
+    let styles = [
+        { name: "color", value: "pink" },
+        { name: "font-size", value: "22px" },
+        { name: "text-decoration", value: "underline" },
+        { name: "text-align", value: "center" }
+    ];
+
+    function printStyled(styles, text) {
+        let styleString = styles.map(s => `${s.name}: ${s.value}`).join("; ");
+        
+        document.write(`<p style="${styleString}">${text}</p>`);
+    }
+
+    printStyled(styles, "Сюжет оповідає про епоху правління Сулеймана Величного — легендарного султана, сповненого рішучості побудувати впливову державу, а також зробити імперію Османа непереможною. Разом з Паргали Ібрагімом, своїм вірним другом і найближчим соратником, Сулейман згодом досягає великих перемог, а його вплив поширюється як на східні, так і на західні країни.");
+    printStyled([{name:"color", value:"blue"}], "У міру того, як Сулейман перетворюється на могутнього політичного діяча та воїна, у його особистому житті розгортається ворожнеча між Гюррем і Махідевран — наложницями, які претендують на роль фаворитки султана...");*/
+</script>
+</body>
+</html>
